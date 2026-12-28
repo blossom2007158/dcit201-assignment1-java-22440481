@@ -1,6 +1,7 @@
 // Name: Iibimiteeny Blossom Aliodi | Student ID: 22440481 | Question 4
 public class NotificationTest {
     public static void main(String[] args) {
+   
         NotificationService service = new NotificationService();
 
         service.add(new SmsNotification("0241234567", "Lectures start on Monday."));
